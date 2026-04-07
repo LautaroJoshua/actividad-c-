@@ -1,0 +1,28 @@
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.exe
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.deps.json
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.runtimeconfig.json
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.dll
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.pdb
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.dll
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\obj\Debug\net10.0\refint\promedioNotas.dll
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.pdb
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\Actividad C#\promedioNotas\obj\Debug\net10.0\ref\promedioNotas.dll
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.exe
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.deps.json
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.runtimeconfig.json
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.dll
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\bin\Debug\net10.0\promedioNotas.pdb
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.dll
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\obj\Debug\net10.0\refint\promedioNotas.dll
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.pdb
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\obj\Debug\net10.0\promedioNotas.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\U.T.N\MATERIAS SEGUNDO AÑO\PROGRAMACIÓN 3\TEORIA\TPS\Actividad C#\promedioNotas\obj\Debug\net10.0\ref\promedioNotas.dll

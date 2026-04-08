@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\USUARIO\\Desktop\\U.T.N\\MATERIAS SEGUNDO AÑO\\PROGRAMACIÓN 3\\TEORIA\\TPS\\Actividad C#\\promedioNotas\\promedioNotas.csproj",
+      "projectUniqueName": "C:\\Users\\USUARIO\\Desktop\\U.T.N\\MATERIAS SEGUNDO AÑO\\PROGRAMACIÓN 3\\TEORIA profe Amarilla\\TPS\\Actividad C#\\promedioNotas\\promedioNotas.csproj",
       "projectName": "promedioNotas",
-      "projectPath": "C:\\Users\\USUARIO\\Desktop\\U.T.N\\MATERIAS SEGUNDO AÑO\\PROGRAMACIÓN 3\\TEORIA\\TPS\\Actividad C#\\promedioNotas\\promedioNotas.csproj",
+      "projectPath": "C:\\Users\\USUARIO\\Desktop\\U.T.N\\MATERIAS SEGUNDO AÑO\\PROGRAMACIÓN 3\\TEORIA profe Amarilla\\TPS\\Actividad C#\\promedioNotas\\promedioNotas.csproj",
       "packagesPath": "C:\\Users\\USUARIO\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\USUARIO\\Desktop\\U.T.N\\MATERIAS SEGUNDO AÑO\\PROGRAMACIÓN 3\\TEORIA\\TPS\\Actividad C#\\promedioNotas\\obj\\",
+      "outputPath": "C:\\Users\\USUARIO\\Desktop\\U.T.N\\MATERIAS SEGUNDO AÑO\\PROGRAMACIÓN 3\\TEORIA profe Amarilla\\TPS\\Actividad C#\\promedioNotas\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\USUARIO\\AppData\\Roaming\\NuGet\\NuGet.Config"

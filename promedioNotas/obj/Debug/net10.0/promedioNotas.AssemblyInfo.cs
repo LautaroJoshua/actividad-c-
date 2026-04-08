@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("promedioNotas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f41b2f7fc998f0ae37acabbe685d3478a4191ade")]
 [assembly: System.Reflection.AssemblyProductAttribute("promedioNotas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("promedioNotas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

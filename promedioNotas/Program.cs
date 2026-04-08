@@ -53,3 +53,9 @@ namespace promedioNotas
         }
     }
 }
+
+
+
+// Nombre y apellido: Orellana Lautaro
+// Comision: C2
+// Aula: 301

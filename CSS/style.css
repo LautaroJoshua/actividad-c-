@@ -1,0 +1,105 @@
+/* Tanto "margin" y "padding" Cumple la funcion de eliminar el margen por defecto, es decir, evita que los elementos tengan un margen predeterminado que pueda afectar el diseño */
+*{
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Acá declaramos las variables con el fin de no estar repitiendo siempre el mismo codigo de color*/
+:root {
+    --primary-color:#0b18d6;
+    --secondary-color:#0c1dbb;
+}
+
+/* Ocupa el cuerpo completo de la pagina, y dentro de ella se encuentran todas las etiquetas*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--secondary-color);
+    color: #fff;
+}
+
+header {
+    background-color: #050505;
+    padding: 20px 0;
+}
+
+.navbar { /* Con el punto le indicamos que busque la clase "navbar". En caso de ser un id, usamos "#navbar". Al ser una clase usamos el .*/
+    display: flex;
+    justify-content: space-around; /* Centra los elementos horizontalmente en la web*/
+    padding: 0% 20px; /* El primer valor es el margen superior e inferior, y el segundo valor es el margen izquierdo y derecho*/
+}
+
+/* Dentro de la etiqueta "div" que contiene la clase "navbar", busca la clase logo y darle un estilo especifico*/
+.logo{
+    font-size: 24px; /* tamaño de texto. % se suele usar para imagenes*/
+    font-weight: bold; /* El texto es en negrita*/
+    color: var(--primary-color);
+}    
+
+.hero-content img {
+    width: 350px;
+    height: 450px;
+    border-radius: 50%;
+}
+
+.hero-text h1 {
+    color: var(--primary-color);
+}
+
+.hero-text h2 {
+    color: var(--secondary-color);
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 50px 0;
+}
+
+.social-links {
+    display: flex;
+    font-size: 30px;
+    color: red;
+    gap: 20px;
+}
+
+.experiencia {
+    background-color: rgb(44, 44, 43); /* Color central de la web*/
+    display: flex;
+    justify-content: center;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.timeline-content {
+    padding: 20px;
+}
+
+.timeline-items {
+    
+}
+
+.proyectos {
+    display: flex;
+    justify-content: center;
+}
+
+.proyecto-card img {
+    width: 200px;
+    height: 200px;
+}
+
+.footer {
+    background-color: #050505;
+    display: flex;
+    text-align: center;
+    padding: 20px;
+}
+

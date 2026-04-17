@@ -7,8 +7,8 @@
 
 /* Acá declaramos las variables con el fin de no estar repitiendo siempre el mismo codigo de color*/
 :root {
-    --primary-color:#0b18d6;
-    --secondary-color:#0c1dbb;
+    --primary-color:#28287c;
+    --secondary-color:#7a7aec;
 }
 
 /* Ocupa el cuerpo completo de la pagina, y dentro de ella se encuentran todas las etiquetas*/
@@ -66,7 +66,7 @@ header {
 }
 
 .experiencia {
-    background-color: rgb(44, 44, 43); /* Color central de la web*/
+    background-color: rgb(90, 90, 87); /* Color central de la web*/
     display: flex;
     justify-content: center;
 }
@@ -92,12 +92,12 @@ header {
 }
 
 .proyecto-card img {
-    width: 200px;
-    height: 200px;
+    width: 50px;
+    height: 50px;
 }
 
 .footer {
-    background-color: #050505;
+    background-color: #061746;
     display: flex;
     text-align: center;
     padding: 20px;
